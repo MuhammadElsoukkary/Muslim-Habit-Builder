@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81046326227",
+    "project_id": "muslim-habit-builder-0ht2kd",
+    "storage_bucket": "muslim-habit-builder-0ht2kd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81046326227:android:3002c3d5853de4e9d77d26",
+        "android_client_info": {
+          "package_name": "com.mycompany.muslimhabitbuilder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCuFnbQI_8xgLD_d48nxryKa1fhZ5OSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
